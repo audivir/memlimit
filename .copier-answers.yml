@@ -1,7 +1,8 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 description: Watches memory usage of a process and terminates it if a limit is exceeded
+forge: github
 github_org: audivir
 go_module_path: github.com/audivir/memlimit
 go_version: '1.26'
